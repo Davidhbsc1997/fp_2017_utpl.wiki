@@ -76,4 +76,9 @@ y creare una caperta en donde guardare los archivos .py y me coloco en esa caper
 #### una cosa muy importante ,la versión de python que viene por defecto en mi sistema no se quitara,
 para trabajar con python 3.5 , tenemos que hacer  esto python3.5 hello.py si hacemos esto python hello.py estaremos ejecutando nuestro programa con la versión que viene por defecto en mi sistema sistema.
 ![](http://3.bp.blogspot.com/-Od3ZQEuIDsw/Vpph7iVmaxI/AAAAAAAAAcI/5xaXxKwGqm4/s1600/9.jpg)
+## Bibliográfica:
+#### http://es.wikihow.com/instalar-Python
+#### http://pythonistasforever.blogspot.com/2016/01/como-instalar-python-35-en-linux.html
+#### http://manualinux.eu/java.html
+#### https://www.java.com/es/download/help/download_options.xml
 
