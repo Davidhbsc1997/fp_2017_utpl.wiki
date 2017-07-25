@@ -9,5 +9,5 @@ El objetivo de este documento es presentar las características del motor, y dar
 ### ![](file:///C:/Users/PC/Desktop/Captura1.PNG)
 ### A continuación se explicara la funcionalidad del juego :
 # SHOOTING UP PUCKMAN
-#### Es un juego entretenido que  consta de nos niveles, el cual tiene como finalidad  ir acumulando puntos eliminando a su enemigo para de esta manera poder avanzar a la siguiente ronda con un grado de dificultas superior.
- 
+#### Es un juego entretenido que  consta de dos niveles, el cual tiene como finalidad  ir acumulando puntos eliminando a su enemigo para de esta manera poder avanzar a la siguiente ronda con un grado de dificultas superior.
+ ### ![](file:///C:/Users/PC/Desktop/inicio.jpg)
